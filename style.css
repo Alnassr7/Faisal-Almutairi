@@ -64,3 +64,6 @@ html:not(.js) header{flex-wrap:wrap;position:static}
 .logo{font-size:1.2rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.banner.slogan{font-family:Yellowtail,"Aref Ruqaa",cursive;font-size:clamp(2.4rem,10vw,4.5rem);color:var(--y);text-shadow:3px 3px 0 var(--k);padding:.6rem 1rem}
+.slogan a{text-decoration:none}
+
